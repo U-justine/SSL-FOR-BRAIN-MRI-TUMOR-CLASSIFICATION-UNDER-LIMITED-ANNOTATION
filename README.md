@@ -1,11 +1,12 @@
 # Self-Supervised Learning for Brain MRI Tumor Classification Under Limited Annotation
 
-B.Tech final-year project, Information and Communication Technology, Marwadi University, Rajkot, India.
+First completed as a B.Tech project in Information and Communication Technology at Marwadi University, India.
+This version was revised in December 2026 with new code, a cleaned dataset and new experiments.
 
-- **Author:** Umutoni Justine (92200133048)
-- **Guide:** Dr. Nabhan Yousef
+- **Author:** Umutoni Justine · [Portfolio](https://u-justine.github.io/My-portifolio/) · [GitHub](https://github.com/U-justine)
+- **Guide of the original project:** Dr. Nabhan Yousef
 
-The full project report is in [`report/`](report/Brain_MRI_Tumor_Final_Report.pdf).
+The full project report is in [`report/`](report/Brain_MRI_Tumor_Portfolio_Report.pdf).
 
 ## Question
 

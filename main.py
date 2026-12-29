@@ -1,6 +1,6 @@
 """
 Self-Supervised Learning for Brain MRI Tumor Classification Under Limited Annotation
-Umutoni Justine - 92200133048
+Umutoni Justine
 
 Runs all steps in order. If it stops, run it again: finished parts are skipped.
 """
