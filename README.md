@@ -5,6 +5,8 @@ B.Tech final-year project, Information and Communication Technology, Marwadi Uni
 - **Author:** Umutoni Justine (92200133048)
 - **Guide:** Dr. Nabhan Yousef
 
+The full project report is in [`report/`](report/Brain_MRI_Tumor_Final_Report.pdf).
+
 ## Question
 
 Labeling MRI scans needs expert radiologists. Can a model that first learns from
@@ -147,6 +149,7 @@ New results are written to `results/`. Options: `--seeds 1`, `--methods "ImageNe
 | `start_windows.bat` | set up and run on Windows |
 | `run_on_colab.ipynb`, `run_on_kaggle.ipynb` | run on Google Colab or Kaggle |
 | `published_results/` | results of the report |
+| `report/` | the project report (PDF) |
 
 ## Limitations
 
