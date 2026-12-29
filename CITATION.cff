@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Self-Supervised Learning for Brain MRI Tumor Classification Under Limited Annotation"
+type: software
+authors:
+  - family-names: Umutoni
+    given-names: Justine
+    affiliation: "Marwadi University, Department of Information and Communication Technology"
+repository-code: "https://github.com/U-justine/SSL-FOR-BRAIN-MRI-TUMOR-CLASSIFICATION-UNDER-LIMITED-ANNOTATION"

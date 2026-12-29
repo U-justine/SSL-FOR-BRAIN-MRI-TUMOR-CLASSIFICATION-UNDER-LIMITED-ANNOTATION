@@ -1,0 +1,10 @@
+# not published: dataset, model weights, temporary files
+dataset/
+results*/encoders/*.pt
+*.tmp
+*.part
+__pycache__/
+.venv/
+venv/
+results/
+brain_mri_ssl.zip
