@@ -57,7 +57,7 @@ All tables, logs, figures and predictions are in [`published_results/`](publishe
 ## Dataset
 
 [Brain Tumor Classification (MRI)](https://www.kaggle.com/dsv/1183165) by Bhuvaji et al., 2020.
-It is not included here. `main.py` downloads it if the `dataset` folder is missing.
+It is not included here. [`main.py`](main.py) downloads it if the `dataset` folder is missing.
 
 | Class | Training | Testing |
 |---|---|---|
@@ -106,10 +106,10 @@ pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorc
 pip install -r requirements.txt
 ```
 
-**Windows:** double-click `start_windows.bat`. It installs everything in a separate `.venv`
+**Windows:** double-click [`start_windows.bat`](start_windows.bat). It installs everything in a separate `.venv`
 folder and runs all steps.
 
-**No NVIDIA GPU:** open `run_on_kaggle.ipynb` in Kaggle or `run_on_colab.ipynb` in Google Colab.
+**No NVIDIA GPU:** open [`run_on_kaggle.ipynb`](run_on_kaggle.ipynb) in Kaggle or [`run_on_colab.ipynb`](run_on_colab.ipynb) in Google Colab.
 
 **By hand:**
 
@@ -135,21 +135,21 @@ New results are written to `results/`. Options: `--seeds 1`, `--methods "ImageNe
 
 | File | Purpose |
 |---|---|
-| `config.py` | all settings |
-| `data_loader.py` | load images, remove copies, split the data |
-| `augmentations.py` | random crop, flip, rotation, intensity, blur |
-| `networks.py` | ResNet-18, projection heads, NT-Xent loss |
-| `pretrain.py` | SimCLR pretraining |
-| `finetune.py` | training and testing of the five methods |
-| `linear_eval.py` | linear evaluation of frozen encoders |
-| `make_report.py` | tables and figures |
-| `main.py` | runs all steps |
-| `check_pc.py`, `test_code.py` | checks |
-| `utils.py` | shared helpers |
-| `start_windows.bat` | set up and run on Windows |
-| `run_on_colab.ipynb`, `run_on_kaggle.ipynb` | run on Google Colab or Kaggle |
-| `published_results/` | results of the report |
-| `report/` | the project report (PDF) |
+| [`config.py`](config.py) | all settings |
+| [`data_loader.py`](data_loader.py) | load images, remove copies, split the data |
+| [`augmentations.py`](augmentations.py) | random crop, flip, rotation, intensity, blur |
+| [`networks.py`](networks.py) | ResNet-18, projection heads, NT-Xent loss |
+| [`pretrain.py`](pretrain.py) | SimCLR pretraining |
+| [`finetune.py`](finetune.py) | training and testing of the five methods |
+| [`linear_eval.py`](linear_eval.py) | linear evaluation of frozen encoders |
+| [`make_report.py`](make_report.py) | tables and figures |
+| [`main.py`](main.py) | runs all steps |
+| [`check_pc.py`](check_pc.py), [`test_code.py`](test_code.py) | checks |
+| [`utils.py`](utils.py) | shared helpers |
+| [`start_windows.bat`](start_windows.bat) | set up and run on Windows |
+| [`run_on_colab.ipynb`](run_on_colab.ipynb), [`run_on_kaggle.ipynb`](run_on_kaggle.ipynb) | run on Google Colab or Kaggle |
+| [`published_results/`](published_results/) | results of the report |
+| [`report/`](report/) | the project report (PDF) |
 
 ## Limitations
 
